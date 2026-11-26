@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use EpiTA in your research, please cite this software."
+title: "EpiTA: Episodic Adaptation for Few-Label Security Incident Triage in Newly Onboarded Organizations"
+type: software
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: Yang
+    given-names: Guizheng
+  - family-names: Luo
+    given-names: Chengdong
+  - family-names: Tan
+    given-names: Kejiu
+keywords:
+  - security incident triage
+  - few-label adaptation
+  - episodic learning

@@ -1,0 +1,6 @@
+-r requirements-check.txt
+pandas==3.0.6
+pyarrow==26.0.0
+lightgbm==4.7.0
+catboost==1.2.10
+matplotlib==3.11.2

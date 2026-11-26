@@ -1,0 +1,146 @@
+{
+ "variant": "no_levels",
+ "dropped": [
+  "cat_n0",
+  "cat_n1",
+  "cat_n2",
+  "cat_p0",
+  "cat_p1",
+  "cat_p2",
+  "cat_n",
+  "det_n0",
+  "det_n1",
+  "det_n2",
+  "det_p0",
+  "det_p1",
+  "det_p2",
+  "det_n",
+  "title_n0",
+  "title_n1",
+  "title_n2",
+  "title_p0",
+  "title_p1",
+  "title_p2",
+  "title_n"
+ ],
+ "partition": "A",
+ "seed": 0,
+ "n_new_orgs": 185,
+ "n_E": 54994,
+ "n_episode_rows": 805608,
+ "stacker_iters": 650,
+ "P": {
+  "0": {
+   "macro_f1": 47.575,
+   "f1_BP_FP_TP": [
+    69.6,
+    43.67,
+    29.45
+   ],
+   "acc": 57.359,
+   "acc_per_org_mean": 54.617
+  },
+  "5": {
+   "macro_f1": 72.015,
+   "f1_BP_FP_TP": [
+    87.21,
+    68.46,
+    60.38
+   ],
+   "acc": 79.143,
+   "acc_per_org_mean": 76.746
+  },
+  "10": {
+   "macro_f1": 71.588,
+   "f1_BP_FP_TP": [
+    86.93,
+    65.67,
+    62.17
+   ],
+   "acc": 78.774,
+   "acc_per_org_mean": 77.577
+  },
+  "20": {
+   "macro_f1": 74.071,
+   "f1_BP_FP_TP": [
+    88.53,
+    69.97,
+    63.72
+   ],
+   "acc": 80.885,
+   "acc_per_org_mean": 79.75
+  },
+  "50": {
+   "macro_f1": 76.572,
+   "f1_BP_FP_TP": [
+    90.75,
+    79.36,
+    59.6
+   ],
+   "acc": 83.795,
+   "acc_per_org_mean": 80.726
+  }
+ },
+ "C6": {
+  "0": {
+   "macro_f1": 49.592,
+   "f1_BP_FP_TP": [
+    78.73,
+    48.14,
+    21.9
+   ],
+   "acc": 67.527,
+   "acc_per_org_mean": 62.207
+  },
+  "5": {
+   "macro_f1": 77.822,
+   "f1_BP_FP_TP": [
+    91.76,
+    76.62,
+    65.09
+   ],
+   "acc": 83.942,
+   "acc_per_org_mean": 77.653
+  },
+  "10": {
+   "macro_f1": 76.489,
+   "f1_BP_FP_TP": [
+    91.63,
+    76.18,
+    61.65
+   ],
+   "acc": 83.224,
+   "acc_per_org_mean": 79.261
+  },
+  "20": {
+   "macro_f1": 73.673,
+   "f1_BP_FP_TP": [
+    92.1,
+    73.44,
+    55.48
+   ],
+   "acc": 82.173,
+   "acc_per_org_mean": 83.033
+  },
+  "50": {
+   "macro_f1": 81.985,
+   "f1_BP_FP_TP": [
+    94.98,
+    82.54,
+    68.44
+   ],
+   "acc": 88.461,
+   "acc_per_org_mean": 86.671
+  }
+ },
+ "base": {
+  "macro_f1": 49.592,
+  "f1_BP_FP_TP": [
+   78.73,
+   48.14,
+   21.9
+  ],
+  "acc": 67.527,
+  "acc_per_org_mean": 62.207
+ }
+}

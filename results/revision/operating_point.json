@@ -1,0 +1,34 @@
+{
+ "rule": "smallest w in 1.00..5.00 (step 0.01) with pooled dev TP recall of EpiTA >= that of support matching, k=10",
+ "w_star": 1.0,
+ "dev_SM_tp_recall": 66.086,
+ "dev_EpiTA_tp_recall_at_w1": 69.098,
+ "dev_EpiTA_tp_recall_at_w_star": 69.098,
+ "n_dev_rows_pooled": 282241,
+ "per_run": {
+  "A_s0": {
+   "SM_tp_recall": 74.586,
+   "EpiTA_tp_recall_w1": 70.064
+  },
+  "A_s1": {
+   "SM_tp_recall": 56.812,
+   "EpiTA_tp_recall_w1": 54.927
+  },
+  "A_s2": {
+   "SM_tp_recall": 60.056,
+   "EpiTA_tp_recall_w1": 79.163
+  },
+  "B_s0": {
+   "SM_tp_recall": 67.671,
+   "EpiTA_tp_recall_w1": 67.142
+  },
+  "B_s1": {
+   "SM_tp_recall": 71.054,
+   "EpiTA_tp_recall_w1": 67.082
+  },
+  "B_s2": {
+   "SM_tp_recall": 66.993,
+   "EpiTA_tp_recall_w1": 65.467
+  }
+ }
+}
